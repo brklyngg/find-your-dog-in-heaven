@@ -1,0 +1,1011 @@
+{
+  "items": [
+    {
+      "id": "cloud-bumpy",
+      "label": "A fluffy white cloud with moving bumps underneath",
+      "revealLabel": "A grumpy old cat napping on top",
+      "caption": "Technically qualifies.",
+      "firstImpression": "cloud-bumpy.png",
+      "reveal": "cat-on-cloud.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "angel-robes-corgi",
+      "label": "An angel in a long robe, something wiggling at the hem",
+      "revealLabel": "A corgi doing dress-up as the angel's feet",
+      "caption": "He's been doing this for centuries. No one has noticed.",
+      "firstImpression": "angel-robes.png",
+      "reveal": "angel-robes-corgi-reveal.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "halo-shin-height",
+      "label": "A halo floating at shin height",
+      "revealLabel": "A golden retriever wearing it as a necklace",
+      "caption": "It suits him.",
+      "firstImpression": "halo-shin.png",
+      "reveal": "retriever-halo.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "dog-shaped-cloud",
+      "label": "A fluffy cloud shaped unmistakably like a dog",
+      "revealLabel": "Just a cloud",
+      "caption": "The universe has a cruel sense of humor.",
+      "firstImpression": "cloud-dog-shape.png",
+      "reveal": "cloud-just-cloud.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "harp-angel-raccoon",
+      "label": "An angel playing a harp, tail sticking out below robes",
+      "revealLabel": "A raccoon who found a loophole",
+      "caption": "He's been in here since 2019.",
+      "firstImpression": "harp-angel.png",
+      "reveal": "raccoon-harp.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "four-horsemen",
+      "label": "A large robed figure with four mysterious bumps underneath",
+      "revealLabel": "The Four Horsemen on tiny hobby horses",
+      "caption": "Mandatory cuteness compliance.",
+      "firstImpression": "four-bumps-robe.png",
+      "reveal": "four-horsemen-reveal.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "glowing-orb-retriever",
+      "label": "A glowing orb of golden light",
+      "revealLabel": "A golden retriever who ate a glow stick",
+      "caption": "He has no regrets.",
+      "firstImpression": "glowing-orb.png",
+      "reveal": "retriever-glow.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "choir-parrot",
+      "label": "An angel choir, one member clearly not singing",
+      "revealLabel": "A parrot doing his best",
+      "caption": "Pitch-perfect.",
+      "firstImpression": "angel-choir.png",
+      "reveal": "choir-parrot.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "pinocchio-robes",
+      "label": "A robed figure with an unusually long nose",
+      "revealLabel": "Pinocchio",
+      "caption": "Last lie: 'I'm definitely not a dog.'",
+      "firstImpression": "robed-long-nose.png",
+      "reveal": "pinocchio-reveal.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "celestial-toy",
+      "label": "A celestial sphere, humming softly",
+      "revealLabel": "An extremely old celestial dog toy",
+      "caption": "Someone was here.",
+      "firstImpression": "celestial-sphere.png",
+      "reveal": "ancient-dog-toy.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "mysterious-donkey",
+      "label": "A mysterious white shape on a donkey",
+      "revealLabel": "The donkey",
+      "caption": "The donkey would like to retire.",
+      "firstImpression": "shape-on-donkey.png",
+      "reveal": "donkey-alone.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "excalibur",
+      "label": "Excalibur, glowing, in a cloud",
+      "revealLabel": "King Arthur's been looking for a while",
+      "caption": "Still not the sword. Still not your dog.",
+      "firstImpression": "excalibur-cloud.png",
+      "reveal": "king-arthur-looking.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "round-corgi-cherub",
+      "label": "A cherub with wings",
+      "revealLabel": "A very round corgi someone gave wings to",
+      "caption": "Not your corgi. Someone else's.",
+      "firstImpression": "cherub.png",
+      "reveal": "corgi-wings.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "throne-cat",
+      "label": "A cloud shaped like a throne",
+      "revealLabel": "Occupied by a cat, judging everything",
+      "caption": "Always has, always will.",
+      "firstImpression": "cloud-throne.png",
+      "reveal": "cat-throne.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "merkaba-toy",
+      "label": "A spinning Star of David / Merkaba",
+      "revealLabel": "Was a dog's spinning toy the whole time",
+      "caption": "Sacred geometry or fetch accessory? Both.",
+      "firstImpression": "merkaba-spinning.png",
+      "reveal": "dog-spinner-toy.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "buffet-basset",
+      "label": "A celestial buffet table, something moving underneath",
+      "revealLabel": "A very hungry basset hound",
+      "caption": "He's been here 3 minutes.",
+      "firstImpression": "buffet-table.png",
+      "reveal": "basset-buffet.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "noahs-ark",
+      "label": "Noah's Ark, very small",
+      "revealLabel": "Contains two of every animal including two Aussie Shepherds",
+      "caption": "Neither is yours. He checked.",
+      "firstImpression": "noahs-ark.png",
+      "reveal": "ark-reveal.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "burning-bush",
+      "label": "A burning bush",
+      "revealLabel": "Just a bush. On fire.",
+      "caption": "Doing its thing.",
+      "firstImpression": "burning-bush.png",
+      "reveal": "burning-bush-reveal.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "jonah-fish",
+      "label": "Jonah, carrying a large fish",
+      "revealLabel": "He's made peace with it but keeps getting fish assignments",
+      "caption": "He's fine. He's definitely fine.",
+      "firstImpression": "jonah-fish.png",
+      "reveal": "jonah-resigned.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "bounce-house",
+      "label": "A heavenly bounce house",
+      "revealLabel": "A dog is absolutely in there",
+      "caption": "Not yours. But whoever's dog this is, they lucked out.",
+      "firstImpression": "bounce-house.png",
+      "reveal": "bounce-house-dog.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "seven-layer-cloud",
+      "label": "A seven-layer cloud, each more elaborate",
+      "revealLabel": "Bottom layer: a very confused sheepdog",
+      "caption": "He got in on the ground floor.",
+      "firstImpression": "layered-cloud.png",
+      "reveal": "sheepdog-bottom.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "scarecrow",
+      "label": "A glowing figure with outstretched arms",
+      "revealLabel": "Actually a scarecrow",
+      "caption": "He wanted a heart. He's in the right place.",
+      "firstImpression": "glowing-figure-arms.png",
+      "reveal": "scarecrow-reveal.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "karma-wheel-dog",
+      "label": "The Wheel of Karma, spinning",
+      "revealLabel": "A dog is asleep in one section, labeled 'on break'",
+      "caption": "He'll spin again when he's ready.",
+      "firstImpression": "karma-wheel.png",
+      "reveal": "karma-dog-break.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "celestial-library-beagle",
+      "label": "A celestial library, one book vibrating",
+      "revealLabel": "A sleeping beagle chose the best nap spot",
+      "caption": "No one has the heart to move him.",
+      "firstImpression": "celestial-library.png",
+      "reveal": "beagle-library.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "floating-beard-wizard",
+      "label": "A long, magnificent beard floating past",
+      "revealLabel": "Attached to an old wizard",
+      "caption": "Gandalf or God. The intake forms were unclear.",
+      "firstImpression": "floating-beard.png",
+      "reveal": "wizard-reveal.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "harp-tabby",
+      "label": "A self-playing harp",
+      "revealLabel": "A tabby cat, delighted",
+      "caption": "She takes requests.",
+      "firstImpression": "self-playing-harp.png",
+      "reveal": "tabby-harp.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "walking-sandals",
+      "label": "A pair of walking sandals",
+      "revealLabel": "Walking alone, confident",
+      "caption": "They know where they're going.",
+      "firstImpression": "walking-sandals.png",
+      "reveal": "sandals-alone.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "winged-lion-retriever",
+      "label": "A winged lion",
+      "revealLabel": "A sphinx with a golden retriever's face",
+      "caption": "She asked for this look specifically.",
+      "firstImpression": "winged-lion.png",
+      "reveal": "sphinx-retriever.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "rainbow-bridge",
+      "label": "The Rainbow Bridge, distant and glowing",
+      "revealLabel": "Pets crossing, none yours",
+      "caption": "They all made it.",
+      "firstImpression": "rainbow-bridge.png",
+      "reveal": "rainbow-bridge-pets.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "good-dogs-filing-cabinet",
+      "label": "A celestial filing cabinet",
+      "revealLabel": "One drawer: 'Good Dogs' (overflowing)",
+      "caption": "The system was not built for this volume.",
+      "firstImpression": "filing-cabinet.png",
+      "reveal": "good-dogs-drawer.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "cloud-zoomies",
+      "label": "A fluffy cloud doing zoomies",
+      "revealLabel": "Clouds don't do zoomies",
+      "caption": "Look closer.",
+      "firstImpression": "cloud-zoomies.png",
+      "reveal": "cloud-zoomies-reveal.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "cats-in-robes",
+      "label": "A monk in orange robes",
+      "revealLabel": "Several cats under the robe",
+      "caption": "They followed him. He didn't stop them.",
+      "firstImpression": "monk-robes.png",
+      "reveal": "cats-robe-reveal.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "kangaroo-dog",
+      "label": "A celestial kangaroo",
+      "revealLabel": "Joey has a joey, the innermost joey is a small dog",
+      "caption": "Everyone is fine. Everyone is so fine.",
+      "firstImpression": "kangaroo.png",
+      "reveal": "kangaroo-dog-inside.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "shepherd-aussie",
+      "label": "A shepherd looking for his flock",
+      "revealLabel": "One Aussie Shepherd is herding the other sheep",
+      "caption": "She can't help it.",
+      "firstImpression": "shepherd-flock.png",
+      "reveal": "aussie-herding.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "pancakes",
+      "label": "A levitating stack of pancakes",
+      "revealLabel": "Pure breakfast energy",
+      "caption": "No dog. Just pancakes.",
+      "firstImpression": "pancakes.png",
+      "reveal": "pancakes-reveal.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "pulsing-orb-heartbeat",
+      "label": "A glowing orb, blue, pulsing rhythmically",
+      "revealLabel": "You count the pulses. That's a heartbeat you know.",
+      "caption": "Carry on.",
+      "firstImpression": "pulsing-orb-blue.png",
+      "reveal": "heartbeat-orb.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "ice-cream-cart",
+      "label": "A celestial ice cream cart with a very long animal line",
+      "revealLabel": "Free for all arrivals",
+      "caption": "Free for all arrivals.",
+      "firstImpression": "ice-cream-cart.png",
+      "reveal": "ice-cream-line.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "thunderbolt-jar",
+      "label": "A thunderbolt in a jar, labeled 'Do Not Open'",
+      "revealLabel": "Puppy nose prints on the inside of the glass",
+      "caption": "Someone tested this.",
+      "firstImpression": "thunderbolt-jar.png",
+      "reveal": "paw-prints-glass.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "diogenes",
+      "label": "Diogenes with his lantern",
+      "revealLabel": "Still looking for an honest man",
+      "caption": "Found seven dogs though. Good dogs.",
+      "firstImpression": "diogenes-lantern.png",
+      "reveal": "diogenes-dogs.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "tall-shadow-mouse",
+      "label": "A very tall shadow with four legs and a tail",
+      "revealLabel": "Cast by a very small mouse",
+      "caption": "Trick of the light.",
+      "firstImpression": "tall-dog-shadow.png",
+      "reveal": "tiny-mouse-shadow.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "post-office-border-collie",
+      "label": "A celestial post office",
+      "revealLabel": "A border collie volunteer sorting all the lost mail",
+      "caption": "She started yesterday. She's already employee of the month.",
+      "firstImpression": "post-office.png",
+      "reveal": "border-collie-sorting.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "soap-bubble",
+      "label": "A soap bubble the size of a bus",
+      "revealLabel": "Inside: miniature paradise, dog-shaped cloud, stick waiting to be thrown",
+      "caption": "Forever throw. Forever fetch.",
+      "firstImpression": "giant-soap-bubble.png",
+      "reveal": "bubble-paradise.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "dreidel",
+      "label": "A dreidel, spinning",
+      "revealLabel": "Lands on gimel every time",
+      "caption": "It's always gimel up here.",
+      "firstImpression": "dreidel.png",
+      "reveal": "dreidel-gimel.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "doghouse-construction",
+      "label": "A celestial construction zone",
+      "revealLabel": "Building a very large doghouse, sign: 'Est. Completion: Soon'",
+      "caption": "Soon.",
+      "firstImpression": "construction-zone.png",
+      "reveal": "doghouse-construction.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "tin-man",
+      "label": "The Tin Man",
+      "revealLabel": "He got his heart. He is crying. He is extremely happy.",
+      "caption": "No dog. Just a lot of feelings.",
+      "firstImpression": "tin-man.png",
+      "reveal": "tin-man-crying-happy.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "avalon",
+      "label": "Avalon, shrouded in mist",
+      "revealLabel": "King Arthur waiting. His dog with him.",
+      "caption": "Not your dog.",
+      "firstImpression": "avalon-mist.png",
+      "reveal": "arthur-with-dog.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "shy-thundercloud",
+      "label": "A sentient thundercloud",
+      "revealLabel": "Sees you, quickly pretends to be normal",
+      "caption": "Just a cloud. Don't look at me.",
+      "firstImpression": "thundercloud.png",
+      "reveal": "thundercloud-pretending.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "tree-of-life-dog",
+      "label": "The Tree of Life",
+      "revealLabel": "At its roots: a sleeping dog, beautiful, ancient",
+      "caption": "Not yours. But they're exactly where they should be.",
+      "firstImpression": "tree-of-life.png",
+      "reveal": "tree-root-dog.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "celestial-beach",
+      "label": "A celestial beach, stretching into golden light",
+      "revealLabel": "Every dog who ever loved the beach, running back and forth",
+      "caption": "They're so happy it hurts.",
+      "firstImpression": "celestial-beach.png",
+      "reveal": "beach-dogs-running.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "crown-cat",
+      "label": "A golden crown",
+      "revealLabel": "Being worn by a cat who found it — she has accepted the responsibility",
+      "caption": "All hail.",
+      "firstImpression": "golden-crown.png",
+      "reveal": "cat-crown.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "kibble-rain-cloud",
+      "label": "A cloud raining gently",
+      "revealLabel": "Not water. Kibble.",
+      "caption": "Someone's bowl is full.",
+      "firstImpression": "rain-cloud.png",
+      "reveal": "kibble-rain.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "hammock-beagle",
+      "label": "A celestial hammock",
+      "revealLabel": "Very old beagle, resting for 400 years",
+      "caption": "400 more to go.",
+      "firstImpression": "celestial-hammock.png",
+      "reveal": "beagle-hammock.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "divine-scales",
+      "label": "Divine scales like Lady Justice",
+      "revealLabel": "One side: a lifetime of good deeds. Other side: a well-loved tennis ball",
+      "caption": "Perfectly balanced.",
+      "firstImpression": "divine-scales.png",
+      "reveal": "scales-tennis-ball.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "dog-door-sky",
+      "label": "A small doorway in the sky",
+      "revealLabel": "The size of your dog's dog door",
+      "caption": "Custom fit.",
+      "firstImpression": "sky-doorway.png",
+      "reveal": "dog-door-sky.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "luminous-eyes",
+      "label": "A pair of luminous eyes in a dark cloud",
+      "revealLabel": "You tilt your head. They tilt back.",
+      "caption": "Hi.",
+      "firstImpression": "luminous-eyes.png",
+      "reveal": "eyes-tilted.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "jukebox",
+      "label": "A celestial jukebox",
+      "revealLabel": "Playing 'Who's a Good Boy?' instrumental, extended remix. No one is changing it.",
+      "caption": "No one is in line to change it.",
+      "firstImpression": "jukebox.png",
+      "reveal": "jukebox-playing.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "paw-print-column",
+      "label": "A column of light, paw print at its base",
+      "revealLabel": "A single muddy paw print. Fresh.",
+      "caption": "Fresh.",
+      "firstImpression": "column-of-light.png",
+      "reveal": "fresh-paw-print.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "gift-tennis-ball",
+      "label": "A wrapped gift, bow on top: 'For Whoever Needs This Most'",
+      "revealLabel": "Inside: slightly chewed tennis ball",
+      "caption": "Still good.",
+      "firstImpression": "wrapped-gift.png",
+      "reveal": "chewed-tennis-ball.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "fast-small-figure",
+      "label": "A small figure, running very fast. Has a tail. Will not be stopped.",
+      "revealLabel": "Going somewhere important",
+      "caption": "Going somewhere important.",
+      "firstImpression": "running-figure.png",
+      "reveal": "running-figure-close.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "movie-theater-aussie",
+      "label": "A celestial movie theater",
+      "revealLabel": "Showing 'The Best Day I Ever Had' — an Aussie Shepherd running through tall grass",
+      "caption": "The whole audience is crying.",
+      "firstImpression": "movie-theater.png",
+      "reveal": "theater-aussie-screen.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "long-corridor",
+      "label": "A long white corridor, silhouette at the far end",
+      "revealLabel": "Four legs. Tail. Looks up.",
+      "caption": "The corridor is very long.",
+      "firstImpression": "white-corridor.png",
+      "reveal": "corridor-silhouette.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "warm-hovering-light",
+      "label": "A warm light hovering, not moving",
+      "revealLabel": "Doesn't go anywhere. Just glows. Patiently.",
+      "caption": "Patiently.",
+      "firstImpression": "warm-hovering-light.png",
+      "reveal": "patient-light.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "couch-cloud-empty",
+      "label": "A cloud shaped exactly like your couch — down to the worn armrest and left cushion",
+      "revealLabel": "Empty. Still warm-looking.",
+      "caption": "Her shape is still in it.",
+      "firstImpression": "couch-cloud.png",
+      "reveal": "couch-cloud-empty.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "distant-bark",
+      "label": "A sound without a source",
+      "revealLabel": "A bark. Far away. The kind that means 'I hear you.'",
+      "caption": "The kind that means 'I hear you.'",
+      "firstImpression": "sound-waves.png",
+      "reveal": "distant-bark.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "shadow-follows",
+      "label": "A shadow that follows you — you're a disembodied hand, you haven't moved",
+      "revealLabel": "Familiar.",
+      "caption": "Familiar.",
+      "firstImpression": "following-shadow.png",
+      "reveal": "familiar-shadow.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "empty-gap",
+      "label": "Nothing — a gap in the belt. A pause.",
+      "revealLabel": "...",
+      "caption": "...",
+      "firstImpression": "empty-gap.png",
+      "reveal": "empty-gap-reveal.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "cloud-almost-dog",
+      "label": "An unusually-shaped cumulus, shaped exactly like your dog",
+      "revealLabel": "Just a cloud",
+      "caption": "The universe does this sometimes.",
+      "firstImpression": "cloud-almost-dog.png",
+      "reveal": "just-cloud.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "pig-with-wings",
+      "label": "A pair of angel wings — on a pig",
+      "revealLabel": "It finally happened.",
+      "caption": "It finally happened.",
+      "firstImpression": "pig-wings.png",
+      "reveal": "pig-wings-flying.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "anubis-jackal",
+      "label": "Anubis's jackal — very official",
+      "revealLabel": "He checked. Not your dog. He's so sorry.",
+      "caption": "He's so sorry.",
+      "firstImpression": "anubis-jackal.png",
+      "reveal": "anubis-apologetic.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "yoga-aussie",
+      "label": "A celestial yoga class",
+      "revealLabel": "One pose looks exactly like an Aussie doing downward dog — she's already certified",
+      "caption": "She committed to the bit.",
+      "firstImpression": "yoga-class.png",
+      "reveal": "aussie-yoga.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "grandmother-cat",
+      "label": "A gentle grandmother in a shawl",
+      "revealLabel": "Carrying her cat who she refused to leave without",
+      "caption": "They negotiated at the gate.",
+      "firstImpression": "grandmother-shawl.png",
+      "reveal": "grandmother-cat.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "package-hamster",
+      "label": "A mysterious wrapped package: 'To: Heaven / From: Earth / Contents: One (1) Good Boy'",
+      "revealLabel": "A hamster",
+      "caption": "He was excellent.",
+      "firstImpression": "package-heaven.png",
+      "reveal": "hamster-reveal.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "zeus-cloud",
+      "label": "Zeus's thundercloud, labeled 'Current Mood'",
+      "revealLabel": "Rumbling quietly",
+      "caption": "He's having a day.",
+      "firstImpression": "zeus-cloud.png",
+      "reveal": "zeus-grumpy.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "celestial-salmon",
+      "label": "A river of celestial light, celestial salmon swimming upstream",
+      "revealLabel": "Deeply confused. First day.",
+      "caption": "First day.",
+      "firstImpression": "celestial-river.png",
+      "reveal": "salmon-confused.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "phonograph-whos-a-good-boy",
+      "label": "A phonograph playing music",
+      "revealLabel": "'Who Let The Dogs Out' on loop. One angel looks deeply ashamed.",
+      "caption": "It was already on when I got here.",
+      "firstImpression": "phonograph.png",
+      "reveal": "phonograph-ashamed-angel.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "holy-ostrich",
+      "label": "An enormous egg, moving",
+      "revealLabel": "A very large, very holy ostrich hatching",
+      "caption": "She has always been here.",
+      "firstImpression": "enormous-egg.png",
+      "reveal": "holy-ostrich.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "saint-peter-tally",
+      "label": "Saint Peter with a clipboard",
+      "revealLabel": "His tally today: 847,293 dogs",
+      "caption": "A good day.",
+      "firstImpression": "saint-peter.png",
+      "reveal": "peter-tally.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "moses-river",
+      "label": "A celestial river — Moses attempting to part it",
+      "revealLabel": "It keeps reforming. He's frustrated but committed.",
+      "caption": "He's frustrated but committed.",
+      "firstImpression": "moses-river.png",
+      "reveal": "moses-frustrated.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "dachshund-totem",
+      "label": "A dachshund totem pole",
+      "revealLabel": "Six dachshunds in a trench coat, shaped vaguely like one angel",
+      "caption": "They've been doing this for years.",
+      "firstImpression": "dachshund-totem.png",
+      "reveal": "dachshund-trenchcoat.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "akashic-records",
+      "label": "The Akashic Records",
+      "revealLabel": "Every dog who ever lived is listed. Your dog is in here somewhere.",
+      "caption": "The index is 4,000 pages. You're on page one.",
+      "firstImpression": "akashic-records.png",
+      "reveal": "akashic-open.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "maat-feather",
+      "label": "A floating feather — Egyptian Ma'at feather",
+      "revealLabel": "Used to weigh hearts. Very light. Your dog would ace this.",
+      "caption": "Obviously.",
+      "firstImpression": "maat-feather.png",
+      "reveal": "maat-feather-floating.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "buddha-blanket",
+      "label": "Buddha, cross-legged, in a blanket",
+      "revealLabel": "That's it. That's just Buddha.",
+      "caption": "He's having a very peaceful morning.",
+      "firstImpression": "buddha.png",
+      "reveal": "buddha-peaceful.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "minion",
+      "label": "A Minion",
+      "revealLabel": "How? No one knows.",
+      "caption": "They are having a great time.",
+      "firstImpression": "minion.png",
+      "reveal": "minion-happy.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "saint-anthony-lost-found",
+      "label": "A celestial lost-and-found, led by Saint Anthony",
+      "revealLabel": "Behind him: three left shoes, one umbrella, and a medium-sized dog",
+      "caption": "He's been looking for this one.",
+      "firstImpression": "saint-anthony.png",
+      "reveal": "anthony-lost-found.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "narcissus-pool",
+      "label": "Narcissus at a shimmering pool",
+      "revealLabel": "His reflection barks at him. He's confused but pleased.",
+      "caption": "He has learned something today.",
+      "firstImpression": "narcissus-pool.png",
+      "reveal": "narcissus-barking.png",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "escalator-pets",
+      "label": "A very long escalator",
+      "revealLabel": "Full of pets going up, full of questions coming down",
+      "caption": "It's a process.",
+      "firstImpression": "celestial-escalator.png",
+      "reveal": "escalator-pets.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "whiteboard-paw-note",
+      "label": "A divine whiteboard with a to-do list",
+      "revealLabel": "Someone has written 'TO DO: Find [your dog's name]' — handwriting looks like paw prints",
+      "caption": "An inside job.",
+      "firstImpression": "divine-whiteboard.png",
+      "reveal": "paw-print-todo.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "celestial-map",
+      "label": "A celestial map with a paw print on one location",
+      "revealLabel": "The map has no scale. She's close. Probably.",
+      "caption": "She's close. Probably.",
+      "firstImpression": "celestial-map.png",
+      "reveal": "paw-map.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "pillar-smoke-fire",
+      "label": "A pillar of smoke and fire — very dramatic",
+      "revealLabel": "Nothing inside.",
+      "caption": "Just dramatic.",
+      "firstImpression": "pillar-smoke-fire.png",
+      "reveal": "pillar-empty.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "gentle-shepherd-rhythm",
+      "label": "A gentle shepherd counting his flock",
+      "revealLabel": "One is always missing, one is always found. He does this every day.",
+      "caption": "He likes the rhythm.",
+      "firstImpression": "gentle-shepherd.png",
+      "reveal": "shepherd-counting.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "blinking-cloud",
+      "label": "A very round cloud",
+      "revealLabel": "It blinks. It's a cloud. It blinks again.",
+      "caption": "We will not speak of this.",
+      "firstImpression": "round-cloud.png",
+      "reveal": "blinking-cloud.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "bench-two-old-dogs",
+      "label": "A celestial park bench",
+      "revealLabel": "Two old dogs asleep together. One opens an eye, wags once, goes back to sleep.",
+      "caption": "They've found each other. They're good.",
+      "firstImpression": "park-bench.png",
+      "reveal": "bench-two-dogs.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "kibble-trail",
+      "label": "A trail of kibble leading off the belt into the light",
+      "revealLabel": "Whoever's it is, they laid a trap",
+      "caption": "Smart dog.",
+      "firstImpression": "kibble-trail.png",
+      "reveal": "kibble-trail-light.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "warm-silence",
+      "label": "A still, warm silence — no object",
+      "revealLabel": "Just the sound of a very good memory",
+      "caption": "Take a second.",
+      "firstImpression": "warm-silence.png",
+      "reveal": "memory-glow.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "well-chewed-toys",
+      "label": "A pile of well-chewed toys, each one beloved",
+      "revealLabel": "Each one perfect. Each one waiting.",
+      "caption": "She'll be back.",
+      "firstImpression": "chewed-toys-pile.png",
+      "reveal": "toys-waiting.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "open-dog-door",
+      "label": "An open dog door, mounted in nothing, leading nowhere",
+      "revealLabel": "Muddy paw prints on both sides",
+      "caption": "She's been going through this all day.",
+      "firstImpression": "floating-dog-door.png",
+      "reveal": "paw-prints-both-sides.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "blue-grey-dissolves",
+      "label": "A soft blue-grey shape at the edge of your vision",
+      "revealLabel": "When you check, it shifts, almost-resolves, then dissolves — just a trick of the light",
+      "caption": "The universe does this.",
+      "firstImpression": "blue-grey-shape.png",
+      "reveal": "dissolved-shape.png",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "note-on-belt",
+      "label": "A note, folded, floating on the belt",
+      "revealLabel": "It says 'Warm. Getting warmer.' Unsigned. The handwriting looks like paw prints.",
+      "caption": "She left a note.",
+      "firstImpression": "folded-note.png",
+      "reveal": "paw-print-note.png",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "cloud-dog-shape-achingly",
+      "label": "A pile of clouds shaped — unmistakably, achingly — like a very large dog sleeping",
+      "revealLabel": "Just clouds",
+      "caption": "Some shapes you can't unlearn.",
+      "firstImpression": "cloud-dog-pile.png",
+      "reveal": "just-clouds.png",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "infinite-leash",
+      "label": "A very long leash, the kind that extends forever",
+      "revealLabel": "One end trailing into the golden light",
+      "caption": "You know.",
+      "firstImpression": "long-leash.png",
+      "reveal": "leash-into-light.png",
+      "revealAnimation": "glow"
+    }
+  ],
+  "dogRevealScenarios": [
+    {
+      "id": "couch-cushion",
+      "firstImpression": "cloud-couch-occupied.png",
+      "revealLabel": "She's there. Asleep on a cloud shaped exactly like your couch cushion. She lifts her head when you check. Her tail starts going.",
+      "caption": "There you are.",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "angel-robe",
+      "firstImpression": "angel-robes-long.png",
+      "revealLabel": "She's under the robe. Completely asleep. The angel has no idea.",
+      "caption": "She found a system.",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "bounce-house-zoomies",
+      "firstImpression": "bounce-house-shaking.png",
+      "revealLabel": "She's inside doing full-tilt zoomies. She doesn't see you at first. Then she does.",
+      "caption": "She's been in here this whole time.",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "pile-of-toys",
+      "firstImpression": "toys-pile-moving.png",
+      "revealLabel": "She's asleep in the middle of her toys. They're all hers. Someone brought them.",
+      "caption": "They sent everything she loved.",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "celestial-beach-zoomies",
+      "firstImpression": "beach-golden-far.png",
+      "revealLabel": "She's mid-zoomie along the waterline. She stops. She turns. She runs toward you.",
+      "caption": "She finally gets to run on a beach forever.",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "actual-dog-bed",
+      "firstImpression": "familiar-dog-bed.png",
+      "revealLabel": "Her actual dog bed. Somehow here. She's in it. She opens one eye.",
+      "caption": "They sent it ahead.",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "kibble-rain-sitting",
+      "firstImpression": "kibble-cloud-patient.png",
+      "revealLabel": "She's sitting beneath the kibble-rain cloud, perfectly still, not moving, extremely patient, extremely good.",
+      "caption": "She waited.",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "soap-bubble-inside",
+      "firstImpression": "bubble-warm-glow.png",
+      "revealLabel": "She's inside the enormous soap bubble. Lounging in miniature paradise. She wags when you tap the surface.",
+      "caption": "She got in when no one was looking.",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "movie-theater-front-row",
+      "firstImpression": "theater-doors.png",
+      "revealLabel": "She's in the front row. The screen shows the best day she ever had. She sees you and turns around.",
+      "caption": "She saved you a seat.",
+      "revealAnimation": "glow"
+    },
+    {
+      "id": "dog-door-mid-crossing",
+      "firstImpression": "dog-door-cloud.png",
+      "revealLabel": "She's coming through right now. Mid-door, one paw out, looking up at you.",
+      "caption": "She found the shortcut.",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "park-bench-old-friend",
+      "firstImpression": "bench-warm-light.png",
+      "revealLabel": "She's asleep on the bench against an old hound. She smells you before she sees you. One ear goes up.",
+      "caption": "She made a friend. She's been happy.",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "cloud-tunnel",
+      "firstImpression": "cloud-lump-moving.png",
+      "revealLabel": "She was tunneling through clouds. She emerges, triumphant, covered in cloud-fluff, enormously pleased with herself.",
+      "caption": "She has been doing this for a while.",
+      "revealAnimation": "shake"
+    },
+    {
+      "id": "blanket-house",
+      "firstImpression": "floating-blanket.png",
+      "revealLabel": "She is under the blanket. This is her house now. She made it her house.",
+      "caption": "Classic move.",
+      "revealAnimation": "lift"
+    },
+    {
+      "id": "angel-choir-barking",
+      "firstImpression": "choir-one-off-key.png",
+      "revealLabel": "She is in the choir. She has been barking along. The other angels are being very supportive.",
+      "caption": "She committed to the bit.",
+      "revealAnimation": "unfold"
+    },
+    {
+      "id": "celestial-garden",
+      "firstImpression": "garden-blooming.png",
+      "revealLabel": "She's nose-deep in the garden. She smells everything. She is so happy. She looks up when she hears you.",
+      "caption": "She got here first. She's been exploring.",
+      "revealAnimation": "glow"
+    }
+  ]
+}
