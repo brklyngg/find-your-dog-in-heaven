@@ -35,9 +35,24 @@ export class Item {
     //   const img = scene.add.image(0, 0, data.firstImpression)
     //   img.setDisplaySize(ITEM_SIZE, ITEM_SIZE)
     const isTheDog = 'isTheDog' in data && data.isTheDog
-    const fillColor = isTheDog ? 0x4a7fc1 : Phaser.Display.Color.RandomRGB().color
+    
+    // Warm, heavenly palette instead of random RGB
+    // Cycle through warm creams, soft blues, pale golds, dusty pinks
+    const warmColors = [
+      0xf5f0e8, // cream
+      0xfff8ea, // pale cream
+      0xe8d5c4, // taupe
+      0xd4c5b9, // greige
+      0xe8d9d0, // dusty pink
+      0xd4e8f0, // pale blue
+      0xf0e8d4, // warm sand
+      0xe8e0d4, // linen
+    ]
+    const colorIndex = Math.abs(this.hashString(data.label || data.revealLabel)) % warmColors.length
+    const fillColor = isTheDog ? 0xa8d8ea : warmColors[colorIndex]
+    
     this.sprite = scene.add.rectangle(0, 0, ITEM_SIZE, ITEM_SIZE, fillColor)
-    this.sprite.setStrokeStyle(2, 0xc4a882)
+    this.sprite.setStrokeStyle(3, 0xb8a896)
 
     // First-impression label (what it looks like before checking)
     const labelText = scene.add
@@ -131,5 +146,16 @@ export class Item {
 
   private truncate(str: string, max: number) {
     return str.length > max ? str.slice(0, max) + '…' : str
+  }
+
+  // Consistent hash-based color assignment (same item always gets same color)
+  private hashString(str: string): number {
+    let hash = 0
+    for (let i = 0; i < str.length; i++) {
+      const char = str.charCodeAt(i)
+      hash = (hash << 5) - hash + char
+      hash = hash & hash // Convert to 32bit integer
+    }
+    return hash
   }
 }

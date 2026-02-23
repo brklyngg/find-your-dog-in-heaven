@@ -1,5 +1,6 @@
 import Phaser from 'phaser'
 import { Belt } from '../components/Belt'
+import { Hand } from '../components/Hand'
 import { ItemsData, DogRevealScenario, QueueEntry } from '../types'
 import itemsData from '../data/items.json'
 
@@ -61,6 +62,9 @@ export class GameScene extends Phaser.Scene {
 
     // ── Belt ──────────────────────────────────────────────────────────────
     this.belt = new Belt(this, queue)
+
+    // ── Hand cursor ───────────────────────────────────────────────────────
+    new Hand(this)
 
     // ── Events ────────────────────────────────────────────────────────────
     this.events.on('itemChecked', () => {
