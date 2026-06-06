@@ -41,18 +41,68 @@ export class WinScene extends Phaser.Scene {
     })
 
     // TODO: replace with actual dog found sprite/animation
-    const dogPlaceholder = this.add
-      .rectangle(width / 2, height / 2 - 100, 200, 200, 0x4a7fc1)
+    // Dog body — rounded feel
+    const dogBody = this.add
+      .rectangle(width / 2, height / 2 - 100, 180, 160, 0x4a7fc1, 1)
       .setOrigin(0.5)
       .setDepth(1)
-    // Gentle tail-wag: oscillate rotation
+    dogBody.setStrokeStyle(3, 0x3a6fa8)
+
+    // Tail — small rectangle that wags independently
+    const tail = this.add
+      .rectangle(width / 2 + 95, height / 2 - 120, 16, 50, 0x5a8fd1)
+      .setOrigin(0.5, 1)
+      .setDepth(1)
+
+    // Ears — two small tilted rectangles
+    const earL = this.add
+      .rectangle(width / 2 - 60, height / 2 - 180, 30, 40, 0x3a6fa8)
+      .setOrigin(0.5)
+      .setDepth(1)
+      .setAngle(-15)
+    const earR = this.add
+      .rectangle(width / 2 + 60, height / 2 - 180, 30, 40, 0x3a6fa8)
+      .setOrigin(0.5)
+      .setDepth(1)
+      .setAngle(15)
+
+    // Gentle body bounce — like an excited puppy
     this.tweens.add({
-      targets: dogPlaceholder,
-      angle: { from: -8, to: 8 },
-      duration: 300,
+      targets: [dogBody, earL, earR],
+      y: '-=6',
+      duration: 400,
       yoyo: true,
       repeat: -1,
       ease: 'Sine.easeInOut',
+    })
+
+    // Tail wag — fast, jittery, happy
+    this.tweens.add({
+      targets: tail,
+      angle: { from: -25, to: 25 },
+      duration: 180,
+      yoyo: true,
+      repeat: -1,
+      ease: 'Sine.easeInOut',
+    })
+
+    // Ear perk — subtle
+    this.tweens.add({
+      targets: earL,
+      angle: { from: -15, to: -8 },
+      duration: 600,
+      yoyo: true,
+      repeat: -1,
+      ease: 'Sine.easeInOut',
+    })
+    this.tweens.add({
+      targets: earR,
+      angle: { from: 15, to: 8 },
+      duration: 600,
+      yoyo: true,
+      repeat: -1,
+      ease: 'Sine.easeInOut',
+      delay: 100,
     })
 
     // Reveal text — fade in
@@ -130,8 +180,8 @@ export class WinScene extends Phaser.Scene {
       .setAlpha(0)
       .setInteractive({ cursor: 'pointer' })
 
-    replay.on('pointerover', () => replay.setColor('#3d2b1f'))
-    replay.on('pointerout', () => replay.setColor('#8a7060'))
+    replay.on('pointerover', () => { replay.setColor('#3d2b1f'); replay.setScale(1.08) })
+    replay.on('pointerout', () => { replay.setColor('#8a7060'); replay.setScale(1) })
     replay.on('pointerdown', () => {
       this.cameras.main.fade(500, 245, 230, 200)
       this.time.delayedCall(500, () => this.scene.start('PreGame'))

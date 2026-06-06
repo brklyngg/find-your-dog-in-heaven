@@ -2,8 +2,9 @@ import Phaser from 'phaser'
 import { Item } from './Item'
 import { QueueEntry } from '../types'
 
-const BELT_SPEED_PX_PER_MS = 0.09     // normal speed
-const BELT_SPEED_SLOW_PX_PER_MS = 0.025 // hover speed
+const BELT_SPEED_PX_PER_MS = 0.07      // normal speed (meditative)
+const BELT_SPEED_SLOW_PX_PER_MS = 0.018 // hover speed (dramatically slower)
+const SPEED_LERP_FACTOR = 0.04          // how quickly speed transitions (0-1, lower = smoother)
 const ITEM_SPACING = 340              // horizontal gap between item centers
 const BELT_Y = 360                    // vertical center of belt
 const SPAWN_X = 1400                  // where items enter from the right
@@ -16,6 +17,7 @@ export class Belt {
   private queueIndex = 0
   private nextSpawnX = SPAWN_X
   private isHovered = false
+  private currentSpeed = BELT_SPEED_PX_PER_MS
 
   constructor(scene: Phaser.Scene, queue: QueueEntry[]) {
     this.scene = scene
@@ -41,8 +43,10 @@ export class Belt {
   }
 
   update(delta: number) {
-    const speed = this.isHovered ? BELT_SPEED_SLOW_PX_PER_MS : BELT_SPEED_PX_PER_MS
-    const dx = speed * delta
+    // Smooth speed transitions — lerp toward target
+    const targetSpeed = this.isHovered ? BELT_SPEED_SLOW_PX_PER_MS : BELT_SPEED_PX_PER_MS
+    this.currentSpeed += (targetSpeed - this.currentSpeed) * SPEED_LERP_FACTOR
+    const dx = this.currentSpeed * delta
 
     for (const item of this.items) {
       if (!item.isBeingRevealed) {

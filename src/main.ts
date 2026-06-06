@@ -21,4 +21,9 @@ const config: Phaser.Types.Core.GameConfig = {
   },
 }
 
-export default new Phaser.Game(config)
+const game = new Phaser.Game(config)
+
+// Expose for debugging — useful for console testing (remove before v1 launch)
+;(window as unknown as Record<string, unknown>).__PHASER_GAME__ = game
+
+export default game

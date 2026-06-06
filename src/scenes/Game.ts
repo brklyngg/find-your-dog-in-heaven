@@ -1,5 +1,6 @@
 import Phaser from 'phaser'
 import { Belt } from '../components/Belt'
+import { Hand } from '../components/Hand'
 import { ItemsData, DogRevealScenario, QueueEntry } from '../types'
 import itemsData from '../data/items.json'
 
@@ -10,6 +11,8 @@ const DOG_MAX_POSITION = 85
 
 export class GameScene extends Phaser.Scene {
   private belt!: Belt
+  private hand!: Hand
+  private clouds: { obj: Phaser.GameObjects.Ellipse; speed: number }[] = []
   private dogScenario!: DogRevealScenario
   private itemsChecked = 0
 
@@ -54,13 +57,53 @@ export class GameScene extends Phaser.Scene {
 
     // ── Background ────────────────────────────────────────────────────────
     const { width, height } = this.scale
-    // Warm golden gradient (placeholder — replace with layered parallax sprites)
-    this.add.rectangle(0, 0, width, height, 0xfff8ea).setOrigin(0)
-    // Belt platform
-    this.add.rectangle(0, height * 0.65, width, height * 0.35, 0xd4a854).setOrigin(0)
+
+    // Sky gradient: cream top → warm ochre bottom
+    const skyGfx = this.add.graphics()
+    const steps = 32
+    for (let i = 0; i < steps; i++) {
+      const t = i / steps
+      const r = Math.round(255 + (245 - 255) * t)
+      const g = Math.round(248 + (230 - 248) * t)
+      const b = Math.round(234 + (200 - 234) * t)
+      const color = (r << 16) | (g << 8) | b
+      const bandH = (height * 0.65) / steps
+      skyGfx.fillStyle(color, 1)
+      skyGfx.fillRect(0, i * bandH, width, bandH + 1)
+    }
+
+    // Parallax clouds — soft white drifting ellipses
+    const cloudDefs = [
+      { x: 200, y: 80, w: 320, h: 60, alpha: 0.35, speed: 0.008 },
+      { x: 700, y: 140, w: 240, h: 45, alpha: 0.25, speed: 0.012 },
+      { x: 1100, y: 60, w: 400, h: 70, alpha: 0.3, speed: 0.006 },
+      { x: 400, y: 200, w: 180, h: 40, alpha: 0.2, speed: 0.015 },
+    ]
+    for (const c of cloudDefs) {
+      const cloud = this.add.ellipse(c.x, c.y, c.w, c.h, 0xffffff, c.alpha)
+      this.clouds.push({ obj: cloud, speed: c.speed })
+    }
+
+    // Belt platform — warm amber with track lines
+    const beltTop = height * 0.65
+    const beltH = height * 0.35
+    this.add.rectangle(0, beltTop, width, beltH, 0xd4a854).setOrigin(0)
+    // Conveyor track lines
+    const trackGfx = this.add.graphics()
+    trackGfx.lineStyle(1, 0xc49844, 0.5)
+    for (let i = 0; i < 4; i++) {
+      const ty = beltTop + 30 + i * (beltH - 60) / 3
+      trackGfx.lineBetween(0, ty, width, ty)
+    }
+    // Top edge highlight
+    trackGfx.lineStyle(2, 0xe8c060, 0.6)
+    trackGfx.lineBetween(0, beltTop, width, beltTop)
 
     // ── Belt ──────────────────────────────────────────────────────────────
     this.belt = new Belt(this, queue)
+
+    // ── Hand cursor ──────────────────────────────────────────────────────
+    this.hand = new Hand(this)
 
     // ── Events ────────────────────────────────────────────────────────────
     this.events.on('itemChecked', () => {
@@ -81,5 +124,13 @@ export class GameScene extends Phaser.Scene {
 
   update(_time: number, delta: number) {
     this.belt.update(delta)
+
+    // Drift clouds right-to-left, wrap around
+    for (const c of this.clouds) {
+      c.obj.x -= c.speed * delta
+      if (c.obj.x < -250) {
+        c.obj.x = this.scale.width + 250
+      }
+    }
   }
 }
